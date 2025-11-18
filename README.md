@@ -30,6 +30,3 @@ Convert a desktop-only webpage into a **responsive and aesthetic website** that 
 ## 📸 Banner Image Used
 > **Source:** Unsplash (Free to Use)  
 > [https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80](https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80)
-
-
-## 🧩 Folder Structure
